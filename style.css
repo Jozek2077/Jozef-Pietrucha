@@ -1,0 +1,58 @@
+body {
+    background-color: #7a7a7a;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.kwadrat {
+    background-image: url("zdjecie.avif");
+    background-size: cover;
+    background-position: center;
+    width: 25%;
+    height: 500px;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.imie {
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 4px black;
+}
+
+.paragraf {
+    color: white;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 3px black;
+}
+
+.przyciski {
+    background-color: rgb(68, 131, 47);
+    width: 50%;
+    height: 45px;
+
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+
+    border-radius: 6px;
+}
+
+.przyciski a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
